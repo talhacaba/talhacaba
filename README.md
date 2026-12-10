@@ -19,8 +19,6 @@
 
 Working across the hosting industry, software development and infrastructure management since 2019.
 
-Focused on SaaS products, mobile applications, hosting technologies and virtualization platforms.
-
 ### Tech Stack
 
 **Backend & Web**
